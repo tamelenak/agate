@@ -1,0 +1,30 @@
+# AGATE v1.0.0 benchmark class label map: Breast, METABRIC (danenberg)
+# Provenance: pre-registered (ours)
+# Classes: 6 in reference vocabulary (6 present in query)
+side,original_label,mapped_class,status,notes
+query,is_epithelial == 1 (all epithelial phenotypes),Tumor,mapped,
+query,B cells,B cell,mapped,
+query,CD4^{+} T cells,T cell,mapped,
+query,CD8^{+} T cells,T cell,mapped,
+query,T_{Reg} & T_{Ex},T cell,mapped,
+query,Macrophages,Macrophage,mapped,
+query,Endothelial,Endothelial,mapped,
+query,Fibroblasts,Stroma,mapped,
+query,Fibroblasts FSP1^{+},Stroma,mapped,
+query,Myofibroblasts,Stroma,mapped,
+query,Myofibroblasts PDPN^{+},Stroma,mapped,
+query,CD4^{+} T cells & APCs,,dropped,excluded (no counterpart or mixed/artifact)
+query,Macrophages & granulocytes,,dropped,excluded (no counterpart or mixed/artifact)
+query,CD38^{+} lymphocytes,,dropped,excluded (no counterpart or mixed/artifact)
+query,CD57^{+},,dropped,excluded (no counterpart or mixed/artifact)
+query,Ki67^{+},,dropped,excluded (no counterpart or mixed/artifact)
+query,Granulocytes,,dropped,excluded (no counterpart or mixed/artifact)
+reference,T-cells,T cell,mapped,
+reference,B-cells,B cell,mapped,
+reference,Plasmablasts,,dropped,excluded because Wu plasmablasts lack CD20 (Appendix B)
+reference,Myeloid,Macrophage,mapped,
+reference,Endothelial,Endothelial,mapped,
+reference,CAFs,Stroma,mapped,
+reference,PVL,Stroma,mapped,
+reference,Cancer Epithelial,Tumor,mapped,
+reference,Normal Epithelial,Tumor,mapped,

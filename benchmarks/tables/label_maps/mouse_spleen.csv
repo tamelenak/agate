@@ -1,0 +1,28 @@
+# AGATE v1.0.0 benchmark class label map: Mouse spleen (mouse_spleen)
+# Provenance: pre-registered (ours)
+# Classes: 11 in reference vocabulary (7 present in query)
+side,original_label,mapped_class,status,notes
+query,B cells,B cell,mapped,
+query,CD11c(+) B cells,B cell,mapped,
+query,CD4(+) T cells,T cell,mapped,
+query,CD8(+) T cells,T cell,mapped,
+query,B220(+) DN T cells,T cell,mapped,
+query,CD3(+) other markers (-),T cell,mapped,
+query,NK cells,NK cell,mapped,
+query,F4/80(+) mphs,macrophage,mapped,
+query,marginal zone mphs,macrophage,mapped,
+query,granulocytes,granulocyte,mapped,
+query,erythroblasts,erythroid,mapped,
+query,plasma cells,plasma cell,mapped,
+reference,B cell,B cell,mapped,
+reference,NK cell,NK cell,mapped,
+reference,T cell,T cell,mapped,
+reference,proerythroblast,erythroid,mapped,
+reference,erythroblast,erythroid,mapped,
+reference,granulocyte,granulocyte,mapped,
+reference,macrophage,macrophage,mapped,
+reference,plasma cell,plasma cell,mapped,
+reference,immature NKT cell,immature NKT cell,atlas_only,
+reference,macrophage dendritic cell progenitor,macrophage dendritic cell progenitor,atlas_only,
+reference,mature NK T cell,mature NK T cell,atlas_only,
+reference,megakaryocyte-erythroid progenitor cell,megakaryocyte-erythroid progenitor cell,atlas_only,

@@ -1,0 +1,49 @@
+# AGATE v1.0.0 benchmark class label map: Blood, mass cytometry (combat_rna)
+# Provenance: pre-registered (ours)
+# Classes: 10 in reference vocabulary (10 present in query)
+side,original_label,mapped_class,status,notes
+query,Naive CD4 T cells,CD4 T,mapped,
+query,Memory CD4 T cells,CD4 T,mapped,
+query,Cytotoxic CD4 T cells,CD4 T,mapped,
+query,Treg CD4 T cells,CD4 T,mapped,
+query,Activated CD4 T cells,CD4 T,mapped,
+query,HLADR+CD38- CD4 T cells,CD4 T,mapped,
+query,Cytotoxic CD8 T cells,CD8 T,mapped,
+query,Memory CD8 T cells,CD8 T,mapped,
+query,Naive CD8 T cells,CD8 T,mapped,
+query,Activated CD8 T cells,CD8 T,mapped,
+query,CD16posCD56dim NK,NK,mapped,
+query,CD16negCD56dim NK,NK,mapped,
+query,CD16negCD56hi NK,NK,mapped,
+query,CLA+HLADR+ NK cells,NK,mapped,
+query,B cells,B,mapped,
+query,Plasmablasts,plasmablast,mapped,
+query,cMono,monocyte,mapped,
+query,ncMono,monocyte,mapped,
+query,intMono,monocyte,mapped,
+query,cDC1,DC,mapped,
+query,cDC2,DC,mapped,
+query,pDC,DC,mapped,
+query,Non-activated gd T cells,gd T,mapped,
+query,Activated gd T cells,gd T,mapped,
+query,MAIT cells,MAIT,mapped,
+query,DN T cells,DN T,mapped,
+query,Basophil,,dropped,excluded (no counterpart or mixed/artifact)
+query,Unclassified,,dropped,excluded (no counterpart or mixed/artifact)
+reference,CD4,CD4 T,mapped,
+reference,CD8,CD8 T,mapped,
+reference,NK,NK,mapped,
+reference,B,B,mapped,
+reference,PB,plasmablast,mapped,
+reference,cMono,monocyte,mapped,
+reference,ncMono,monocyte,mapped,
+reference,DC,DC,mapped,
+reference,GDT,gd T,mapped,
+reference,MAIT,MAIT,mapped,
+reference,DN,DN T,mapped,
+reference,DP,,dropped,excluded (no counterpart or mixed/artifact)
+reference,iNKT,,dropped,excluded (no counterpart or mixed/artifact)
+reference,HSC,,dropped,excluded (no counterpart or mixed/artifact)
+reference,PLT,,dropped,excluded (no counterpart or mixed/artifact)
+reference,RET,,dropped,excluded (no counterpart or mixed/artifact)
+reference,Mast,,dropped,excluded (no counterpart or mixed/artifact)

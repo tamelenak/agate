@@ -1,0 +1,680 @@
+# AGATE default antibody -> gene table. Built 2026-10-13 by scripts/build_bridge.py; do not edit by hand.
+# One row per (antibody, gene); several genes per antibody are averaged. Names match after
+# agate_sc.norm_name (clone suffix '.N' stripped first, then case, '-', '_', '.', ' ' ignored).
+# Precedence (the first source that names an antibody decides all its genes):
+#   1 UniProt CD list, 2 its parent rule (CD3 = CD3d+CD3e+CD3g), 3 Hao 2021 antibody sheet, 4 HGNC CD group.
+# Gene symbols are current HGNC approved symbols: UniProt rows via their accession, others renamed
+# when a symbol is the previous symbol of exactly one approved gene.
+# Sources (downloaded 2026-10-13):
+#   uniprot: https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/docs/cdlist.txt  sha256 09c57328eea7bd76
+#   hao: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164378/suppl/GSE164378_Antibody_HTO_info.xlsx  sha256 fd7e1c00b883fb95
+#   hgnc_group: https://www.genenames.org/cgi-bin/genegroup/download?id=471&type=branch  sha256 58bd268627de02ec
+#   hgnc_full: https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt  sha256 2828618d23d315be
+# Licences: UniProt cdlist.txt is CC BY 4.0, copyright the UniProt Consortium
+#   (https://www.uniprot.org/help/license); HGNC data are CC0 (https://www.genenames.org/about/license/);
+#   GEO places no restrictions on GSE164378 (Hao et al., Cell 2021, doi:10.1016/j.cell.2021.04.048).
+#   This data file is therefore distributed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/);
+#   AGATE's code is MIT. Changes from the sources: rows reshaped and merged as described above.
+antibody,gene,source
+CD1a,CD1A,UniProt
+CD1b,CD1B,UniProt
+CD1c,CD1C,UniProt
+CD1d,CD1D,UniProt
+CD1e,CD1E,UniProt
+CD2,CD2,UniProt
+CD3d,CD3D,UniProt
+CD3e,CD3E,UniProt
+CD3g,CD3G,UniProt
+CD4,CD4,UniProt
+CD5,CD5,UniProt
+CD6,CD6,UniProt
+CD7,CD7,UniProt
+CD8a,CD8A,UniProt
+CD8b,CD8B,UniProt
+CD9,CD9,UniProt
+CD10,MME,UniProt
+CD11a,ITGAL,UniProt
+CD11b,ITGAM,UniProt
+CD11c,ITGAX,UniProt
+CD11d,ITGAD,UniProt
+CD13,ANPEP,UniProt
+CD14,CD14,UniProt
+CD16a,FCGR3A,UniProt
+CD16b,FCGR3B,UniProt
+CD18,ITGB2,UniProt
+CD19,CD19,UniProt
+CD20,MS4A1,UniProt
+CD21,CR2,UniProt
+CD22,CD22,UniProt
+CD23,FCER2,UniProt
+CD24,CD24,UniProt
+CD25,IL2RA,UniProt
+CD26,DPP4,UniProt
+CD27,CD27,UniProt
+CD28,CD28,UniProt
+CD29,ITGB1,UniProt
+CD30,TNFRSF8,UniProt
+CD31,PECAM1,UniProt
+CD32,FCGR2A,UniProt
+CD33,CD33,UniProt
+CD34,CD34,UniProt
+CD35,CR1,UniProt
+CD36,CD36,UniProt
+CD37,CD37,UniProt
+CD38,CD38,UniProt
+CD39,ENTPD1,UniProt
+CD40,CD40,UniProt
+CD41,ITGA2B,UniProt
+CD42a,GP9,UniProt
+CD42b,GP1BA,UniProt
+CD42c,GP1BB,UniProt
+CD42d,GP5,UniProt
+CD43,SPN,UniProt
+CD44,CD44,UniProt
+CD45,PTPRC,UniProt
+CD46,CD46,UniProt
+CD47,CD47,UniProt
+CD48,CD48,UniProt
+CD49a,ITGA1,UniProt
+CD49b,ITGA2,UniProt
+CD49c,ITGA3,UniProt
+CD49d,ITGA4,UniProt
+CD49e,ITGA5,UniProt
+CD49f,ITGA6,UniProt
+CD50,ICAM3,UniProt
+CD51,ITGAV,UniProt
+CD52,CD52,UniProt
+CD53,CD53,UniProt
+CD54,ICAM1,UniProt
+CD55,CD55,UniProt
+CD56,NCAM1,UniProt
+CD58,CD58,UniProt
+CD59,CD59,UniProt
+CD61,ITGB3,UniProt
+CD62E,SELE,UniProt
+CD62L,SELL,UniProt
+CD62P,SELP,UniProt
+CD63,CD63,UniProt
+CD64,FCGR1A,UniProt
+CD66a,CEACAM1,UniProt
+CD66b,CEACAM8,UniProt
+CD66c,CEACAM6,UniProt
+CD66d,CEACAM3,UniProt
+CD66e,CEACAM5,UniProt
+CD66f,PSG1,UniProt
+CD68,CD68,UniProt
+CD69,CD69,UniProt
+CD70,CD70,UniProt
+CD71,TFRC,UniProt
+CD72,CD72,UniProt
+CD73,NT5E,UniProt
+CD74,CD74,UniProt
+CD79a,CD79A,UniProt
+CD79b,CD79B,UniProt
+CD80,CD80,UniProt
+CD81,CD81,UniProt
+CD82,CD82,UniProt
+CD83,CD83,UniProt
+CD84,CD84,UniProt
+CD85a,LILRB3,UniProt
+CD85c,LILRB5,UniProt
+CD85d,LILRB2,UniProt
+CD85e,LILRA3,UniProt
+CD85f,LILRA5,UniProt
+CD85g,LILRA4,UniProt
+CD85h,LILRA2,UniProt
+CD85i,LILRA1,UniProt
+CD85j,LILRB1,UniProt
+CD85k,LILRB4,UniProt
+CD86,CD86,UniProt
+CD87,PLAUR,UniProt
+CD88,C5AR1,UniProt
+CD89,FCAR,UniProt
+CD90,THY1,UniProt
+CD91,LRP1,UniProt
+CD92,SLC44A1,UniProt
+CD93,CD93,UniProt
+CD94,KLRD1,UniProt
+CD95,FAS,UniProt
+CD96,CD96,UniProt
+CD97,ADGRE5,UniProt
+CD98,SLC3A2,UniProt
+CD99,CD99,UniProt
+CD100,SEMA4D,UniProt
+CD101,CD101,UniProt
+CD102,ICAM2,UniProt
+CD103,ITGAE,UniProt
+CD104,ITGB4,UniProt
+CD105,ENG,UniProt
+CD106,VCAM1,UniProt
+CD107a,LAMP1,UniProt
+CD107b,LAMP2,UniProt
+CD108,SEMA7A,UniProt
+CD109,CD109,UniProt
+CD110,MPL,UniProt
+CD111,NECTIN1,UniProt
+CD112,NECTIN2,UniProt
+CD113,NECTIN3,UniProt
+CD114,CSF3R,UniProt
+CD115,CSF1R,UniProt
+CD116,CSF2RA,UniProt
+CD117,KIT,UniProt
+CD118,LIFR,UniProt
+CD119,IFNGR1,UniProt
+CD120a,TNFRSF1A,UniProt
+CD120b,TNFRSF1B,UniProt
+CD121a,IL1R1,UniProt
+CD121b,IL1R2,UniProt
+CD122,IL2RB,UniProt
+CD123,IL3RA,UniProt
+CD124,IL4R,UniProt
+CD125,IL5RA,UniProt
+CD126,IL6R,UniProt
+CD127,IL7R,UniProt
+CD129,IL9R,UniProt
+CD130,IL6ST,UniProt
+CD131,CSF2RB,UniProt
+CD132,IL2RG,UniProt
+CD133,PROM1,UniProt
+CD134,TNFRSF4,UniProt
+CD135,FLT3,UniProt
+CD136,MST1R,UniProt
+CD137,TNFRSF9,UniProt
+CD138,SDC1,UniProt
+CD140a,PDGFRA,UniProt
+CD140b,PDGFRB,UniProt
+CD141,THBD,UniProt
+CD142,F3,UniProt
+CD143,ACE,UniProt
+CD144,CDH5,UniProt
+CD146,MCAM,UniProt
+CD147,BSG,UniProt
+CD148,PTPRJ,UniProt
+CD150,SLAMF1,UniProt
+CD151,CD151,UniProt
+CD152,CTLA4,UniProt
+CD153,TNFSF8,UniProt
+CD154,CD40LG,UniProt
+CD155,PVR,UniProt
+CD156a,ADAM8,UniProt
+CD156b,ADAM17,UniProt
+CD156c,ADAM10,UniProt
+CD157,BST1,UniProt
+CD158a,KIR2DL1,UniProt
+CD158b1,KIR2DL2,UniProt
+CD158b2,KIR2DL3,UniProt
+CD158d,KIR2DL4,UniProt
+CD158e,KIR3DL1,UniProt
+CD158f1,KIR2DL5A,UniProt
+CD158f2,KIR2DL5B,UniProt
+CD158g,KIR2DS5,UniProt
+CD158h,KIR2DS1,UniProt
+CD158i,KIR2DS4,UniProt
+CD158j,KIR2DS2,UniProt
+CD158k,KIR3DL2,UniProt
+CD158z,KIR3DL3,UniProt
+CD159a,KLRC1,UniProt
+CD159c,KLRC2,UniProt
+CD160,CD160,UniProt
+CD161,KLRB1,UniProt
+CD162,SELPLG,UniProt
+CD163,CD163,UniProt
+CD163b,CD163L1,UniProt
+CD164,CD164,UniProt
+CD166,ALCAM,UniProt
+CD167a,DDR1,UniProt
+CD167b,DDR2,UniProt
+CD168,HMMR,UniProt
+CD169,SIGLEC1,UniProt
+CD170,SIGLEC5,UniProt
+CD171,L1CAM,UniProt
+CD172a,SIRPA,UniProt
+CD172b,SIRPB1,UniProt
+CD172g,SIRPG,UniProt
+CD177,CD177,UniProt
+CD178,FASLG,UniProt
+CD179a,VPREB1,UniProt
+CD179b,IGLL1,UniProt
+CD180,CD180,UniProt
+CD181,CXCR1,UniProt
+CD182,CXCR2,UniProt
+CD183,CXCR3,UniProt
+CD184,CXCR4,UniProt
+CD185,CXCR5,UniProt
+CD186,CXCR6,UniProt
+CD191,CCR1,UniProt
+CD192,CCR2,UniProt
+CD193,CCR3,UniProt
+CD194,CCR4,UniProt
+CD195,CCR5,UniProt
+CD196,CCR6,UniProt
+CD197,CCR7,UniProt
+CDw198,CCR8,UniProt
+CDw199,CCR9,UniProt
+CD200,CD200,UniProt
+CD201,PROCR,UniProt
+CD202b,TEK,UniProt
+CD203a,ENPP1,UniProt
+CD203c,ENPP3,UniProt
+CD204,MSR1,UniProt
+CD205,LY75,UniProt
+CD206,MRC1,UniProt
+CD207,CD207,UniProt
+CD208,LAMP3,UniProt
+CD209,CD209,UniProt
+CD210,IL10RA,UniProt
+CDw210b,IL10RB,UniProt
+CD212,IL12RB1,UniProt
+CD213a1,IL13RA1,UniProt
+CD213a2,IL13RA2,UniProt
+CD215,IL15RA,UniProt
+CD217,IL17RA,UniProt
+CD218a,IL18R1,UniProt
+CD218b,IL18RAP,UniProt
+CD220,INSR,UniProt
+CD221,IGF1R,UniProt
+CD222,IGF2R,UniProt
+CD223,LAG3,UniProt
+CD224,GGT1,UniProt
+CD225,IFITM1,UniProt
+CD226,CD226,UniProt
+CD227,MUC1,UniProt
+CD228,MELTF,UniProt
+CD229,LY9,UniProt
+CD230,PRNP,UniProt
+CD231,TSPAN7,UniProt
+CD232,PLXNC1,UniProt
+CD233,SLC4A1,UniProt
+CD234,ACKR1,UniProt
+CD235a,GYPA,UniProt
+CD235b,GYPB,UniProt
+CD236,GYPC,UniProt
+CD238,KEL,UniProt
+CD239,BCAM,UniProt
+CD240CE,RHCE,UniProt
+CD240D,RHD,UniProt
+CD241,RHAG,UniProt
+CD242,ICAM4,UniProt
+CD243,ABCB1,UniProt
+CD244,CD244,UniProt
+CD246,ALK,UniProt
+CD247,CD247,UniProt
+CD248,CD248,UniProt
+CD249,ENPEP,UniProt
+CD252,TNFSF4,UniProt
+CD253,TNFSF10,UniProt
+CD254,TNFSF11,UniProt
+CD256,TNFSF13,UniProt
+CD257,TNFSF13B,UniProt
+CD258,TNFSF14,UniProt
+CD261,TNFRSF10A,UniProt
+CD262,TNFRSF10B,UniProt
+CD263,TNFRSF10C,UniProt
+CD264,TNFRSF10D,UniProt
+CD265,TNFRSF11A,UniProt
+CD266,TNFRSF12A,UniProt
+CD267,TNFRSF13B,UniProt
+CD268,TNFRSF13C,UniProt
+CD269,TNFRSF17,UniProt
+CD270,TNFRSF14,UniProt
+CD271,NGFR,UniProt
+CD272,BTLA,UniProt
+CD273,PDCD1LG2,UniProt
+CD274,CD274,UniProt
+CD275,ICOSLG,UniProt
+CD276,CD276,UniProt
+CD277,BTN3A1,UniProt
+CD278,ICOS,UniProt
+CD279,PDCD1,UniProt
+CD280,MRC2,UniProt
+CD281,TLR1,UniProt
+CD282,TLR2,UniProt
+CD283,TLR3,UniProt
+CD284,TLR4,UniProt
+CD286,TLR6,UniProt
+CD288,TLR8,UniProt
+CD289,TLR9,UniProt
+CD290,TLR10,UniProt
+CD292,BMPR1A,UniProt
+CDw293,BMPR1B,UniProt
+CD294,PTGDR2,UniProt
+CD295,LEPR,UniProt
+CD296,ART1,UniProt
+CD297,ART4,UniProt
+CD298,ATP1B3,UniProt
+CD299,CLEC4M,UniProt
+CD300a,CD300A,UniProt
+CD300b,CD300LB,UniProt
+CD300c,CD300C,UniProt
+CD300d,CD300LD,UniProt
+CD300e,CD300E,UniProt
+CD300f,CD300LF,UniProt
+CD300g,CD300LG,UniProt
+CD301,CLEC10A,UniProt
+CD302,CD302,UniProt
+CD303,CLEC4C,UniProt
+CD304,NRP1,UniProt
+CD305,LAIR1,UniProt
+CD306,LAIR2,UniProt
+CD307a,FCRL1,UniProt
+CD307b,FCRL2,UniProt
+CD307c,FCRL3,UniProt
+CD307d,FCRL4,UniProt
+CD307e,FCRL5,UniProt
+CD309,KDR,UniProt
+CD312,ADGRE2,UniProt
+CD314,KLRK1,UniProt
+CD315,PTGFRN,UniProt
+CD316,IGSF8,UniProt
+CD317,BST2,UniProt
+CD318,CDCP1,UniProt
+CD319,SLAMF7,UniProt
+CD320,CD320,UniProt
+CD321,F11R,UniProt
+CD322,JAM2,UniProt
+CD324,CDH1,UniProt
+CD325,CDH2,UniProt
+CD326,EPCAM,UniProt
+CD327,SIGLEC6,UniProt
+CD328,SIGLEC7,UniProt
+CD329,SIGLEC8,UniProt
+CD331,FGFR1,UniProt
+CD332,FGFR2,UniProt
+CD333,FGFR3,UniProt
+CD334,FGFR4,UniProt
+CD335,NCR1,UniProt
+CD336,NCR2,UniProt
+CD337,NCR3,UniProt
+CD338,ABCG2,UniProt
+CD339,JAG1,UniProt
+CD340,ERBB2,UniProt
+CD344,FZD4,UniProt
+CD349,FZD9,UniProt
+CD350,FZD10,UniProt
+CD351,FCAMR,UniProt
+CD352,SLAMF6,UniProt
+CD353,SLAMF8,UniProt
+CD354,TREM1,UniProt
+CD355,CRTAM,UniProt
+CD357,TNFRSF18,UniProt
+CD358,TNFRSF21,UniProt
+CD360,IL21R,UniProt
+CD361,EVI2B,UniProt
+CD362,SDC2,UniProt
+CD363,S1PR1,UniProt
+CD364,PI16,UniProt
+CD365,HAVCR1,UniProt
+CD366,HAVCR2,UniProt
+CD367,CLEC4A,UniProt
+CD368,CLEC4D,UniProt
+CD369,CLEC7A,UniProt
+CD370,CLEC9A,UniProt
+CD371,CLEC12A,UniProt
+CD1,CD1A,UniProt (parent of lettered CDs)
+CD1,CD1B,UniProt (parent of lettered CDs)
+CD1,CD1C,UniProt (parent of lettered CDs)
+CD1,CD1D,UniProt (parent of lettered CDs)
+CD1,CD1E,UniProt (parent of lettered CDs)
+CD3,CD3D,UniProt (parent of lettered CDs)
+CD3,CD3E,UniProt (parent of lettered CDs)
+CD3,CD3G,UniProt (parent of lettered CDs)
+CD8,CD8A,UniProt (parent of lettered CDs)
+CD8,CD8B,UniProt (parent of lettered CDs)
+CD11,ITGAL,UniProt (parent of lettered CDs)
+CD11,ITGAM,UniProt (parent of lettered CDs)
+CD11,ITGAX,UniProt (parent of lettered CDs)
+CD11,ITGAD,UniProt (parent of lettered CDs)
+CD16,FCGR3A,UniProt (parent of lettered CDs)
+CD16,FCGR3B,UniProt (parent of lettered CDs)
+CD42,GP9,UniProt (parent of lettered CDs)
+CD42,GP1BA,UniProt (parent of lettered CDs)
+CD42,GP1BB,UniProt (parent of lettered CDs)
+CD42,GP5,UniProt (parent of lettered CDs)
+CD49,ITGA1,UniProt (parent of lettered CDs)
+CD49,ITGA2,UniProt (parent of lettered CDs)
+CD49,ITGA3,UniProt (parent of lettered CDs)
+CD49,ITGA4,UniProt (parent of lettered CDs)
+CD49,ITGA5,UniProt (parent of lettered CDs)
+CD49,ITGA6,UniProt (parent of lettered CDs)
+CD66,CEACAM1,UniProt (parent of lettered CDs)
+CD66,CEACAM8,UniProt (parent of lettered CDs)
+CD66,CEACAM6,UniProt (parent of lettered CDs)
+CD66,CEACAM3,UniProt (parent of lettered CDs)
+CD66,CEACAM5,UniProt (parent of lettered CDs)
+CD66,PSG1,UniProt (parent of lettered CDs)
+CD79,CD79A,UniProt (parent of lettered CDs)
+CD79,CD79B,UniProt (parent of lettered CDs)
+CD85,LILRB3,UniProt (parent of lettered CDs)
+CD85,LILRB5,UniProt (parent of lettered CDs)
+CD85,LILRB2,UniProt (parent of lettered CDs)
+CD85,LILRA3,UniProt (parent of lettered CDs)
+CD85,LILRA5,UniProt (parent of lettered CDs)
+CD85,LILRA4,UniProt (parent of lettered CDs)
+CD85,LILRA2,UniProt (parent of lettered CDs)
+CD85,LILRA1,UniProt (parent of lettered CDs)
+CD85,LILRB1,UniProt (parent of lettered CDs)
+CD85,LILRB4,UniProt (parent of lettered CDs)
+CD107,LAMP1,UniProt (parent of lettered CDs)
+CD107,LAMP2,UniProt (parent of lettered CDs)
+CD120,TNFRSF1A,UniProt (parent of lettered CDs)
+CD120,TNFRSF1B,UniProt (parent of lettered CDs)
+CD121,IL1R1,UniProt (parent of lettered CDs)
+CD121,IL1R2,UniProt (parent of lettered CDs)
+CD140,PDGFRA,UniProt (parent of lettered CDs)
+CD140,PDGFRB,UniProt (parent of lettered CDs)
+CD156,ADAM8,UniProt (parent of lettered CDs)
+CD156,ADAM17,UniProt (parent of lettered CDs)
+CD156,ADAM10,UniProt (parent of lettered CDs)
+CD158,KIR2DL1,UniProt (parent of lettered CDs)
+CD158,KIR2DL4,UniProt (parent of lettered CDs)
+CD158,KIR3DL1,UniProt (parent of lettered CDs)
+CD158,KIR2DS5,UniProt (parent of lettered CDs)
+CD158,KIR2DS1,UniProt (parent of lettered CDs)
+CD158,KIR2DS4,UniProt (parent of lettered CDs)
+CD158,KIR2DS2,UniProt (parent of lettered CDs)
+CD158,KIR3DL2,UniProt (parent of lettered CDs)
+CD158,KIR3DL3,UniProt (parent of lettered CDs)
+CD159,KLRC1,UniProt (parent of lettered CDs)
+CD159,KLRC2,UniProt (parent of lettered CDs)
+CD167,DDR1,UniProt (parent of lettered CDs)
+CD167,DDR2,UniProt (parent of lettered CDs)
+CD172,SIRPA,UniProt (parent of lettered CDs)
+CD172,SIRPB1,UniProt (parent of lettered CDs)
+CD172,SIRPG,UniProt (parent of lettered CDs)
+CD179,VPREB1,UniProt (parent of lettered CDs)
+CD179,IGLL1,UniProt (parent of lettered CDs)
+CD202,TEK,UniProt (parent of lettered CDs)
+CD203,ENPP1,UniProt (parent of lettered CDs)
+CD203,ENPP3,UniProt (parent of lettered CDs)
+CD218,IL18R1,UniProt (parent of lettered CDs)
+CD218,IL18RAP,UniProt (parent of lettered CDs)
+CD235,GYPA,UniProt (parent of lettered CDs)
+CD235,GYPB,UniProt (parent of lettered CDs)
+CD300,CD300A,UniProt (parent of lettered CDs)
+CD300,CD300LB,UniProt (parent of lettered CDs)
+CD300,CD300C,UniProt (parent of lettered CDs)
+CD300,CD300LD,UniProt (parent of lettered CDs)
+CD300,CD300E,UniProt (parent of lettered CDs)
+CD300,CD300LF,UniProt (parent of lettered CDs)
+CD300,CD300LG,UniProt (parent of lettered CDs)
+CD307,FCRL1,UniProt (parent of lettered CDs)
+CD307,FCRL2,UniProt (parent of lettered CDs)
+CD307,FCRL3,UniProt (parent of lettered CDs)
+CD307,FCRL4,UniProt (parent of lettered CDs)
+CD307,FCRL5,UniProt (parent of lettered CDs)
+B7-H4,VTCN1,Hao 2021
+C5L2,C5AR2,Hao 2021
+Cadherin 11,CDH11,Hao 2021
+CCR10,CCR10,Hao 2021
+LAMP-1,LAMP1,Hao 2021
+Nectin-2,NECTIN2,Hao 2021
+CSF-1R,CSF1R,Hao 2021
+c-kit,KIT,Hao 2021
+CD11a/CD18,ITGAL,Hao 2021
+CD11a/CD18,ITGB2,Hao 2021
+LFA-1,ITGAL,Hao 2021
+LFA-1,ITGB2,Hao 2021
+IL-6Ra,IL6R,Hao 2021
+IL-7Ra,IL7R,Hao 2021
+OX40,TNFRSF4,Hao 2021
+Syndecan-1,SDC1,Hao 2021
+Thrombomodulin,THBD,Hao 2021
+VE-cadherin,CDH5,Hao 2021
+CD15,FUT4,Hao 2021
+PVR,PVR,Hao 2021
+KIR2DL1/S1/S3/S5,KIR2DL1,Hao 2021
+CD158b,KIR2DL3,Hao 2021
+KIR2DL2/L3,KIR2DL3,Hao 2021
+NKAT2,KIR2DL3,Hao 2021
+CD158e1,KIR3DL1,Hao 2021
+KIR3DL1,KIR3DL1,Hao 2021
+NKB1,KIR3DL1,Hao 2021
+CD158f,KIR2DL5A,Hao 2021
+KIR2DL5,KIR2DL5A,Hao 2021
+Sialoadhesin,SIGLEC1,Hao 2021
+Siglec-1,SIGLEC1,Hao 2021
+L1CAM,L1CAM,Hao 2021
+SIRPa,SIRPA,Hao 2021
+Fas-L,FASLG,Hao 2021
+CXCR4,CXCR4,Hao 2021
+CXCR5,CXCR5,Hao 2021
+CXCR6,CXCR6,Hao 2021
+CCR2,CCR2,Hao 2021
+CCR3,CCR3,Hao 2021
+CCR4,CCR4,Hao 2021
+CCR5,CCR5,Hao 2021
+CCR6,CCR6,Hao 2021
+CD199,CCR9,Hao 2021
+CCR9,CCR9,Hao 2021
+EPCR,PROCR,Hao 2021
+Tie2/Tek,TEK,Hao 2021
+E-NPP3,ENPP3,Hao 2021
+DEC-205,LY75,Hao 2021
+MMR,MRC1,Hao 2021
+Langerin,CD207,Hao 2021
+DC-SIGN,CD209,Hao 2021
+LAG-3,LAG3,Hao 2021
+DNAM-1,CD226,Hao 2021
+Glycophorin A,GYPA,Hao 2021
+CD235ab,GYPA,Hao 2021
+ABCB1,ABCB1,Hao 2021
+2B4,CD244,Hao 2021
+TRAIL,TNFSF10,Hao 2021
+TACI,TNFRSF13B,Hao 2021
+BAFF-R,TNFRSF13C,Hao 2021
+BCMA,TNFRSF17,Hao 2021
+HVEM,TNFRSF14,Hao 2021
+TR2,TNFRSF14,Hao 2021
+NGFR,NGFR,Hao 2021
+BTLA,BTLA,Hao 2021
+B7-DC,PDCD1LG2,Hao 2021
+PD-L2,PDCD1LG2,Hao 2021
+B7-H1,CD274,Hao 2021
+PD-L1,CD274,Hao 2021
+B7-H2,ICOSLG,Hao 2021
+ICOSL,ICOSLG,Hao 2021
+B7-RP1,ICOSLG,Hao 2021
+ICOS,ICOS,Hao 2021
+PD-1,PDCD1,Hao 2021
+TLR4,TLR4,Hao 2021
+CRTH2,PTGDR2,Hao 2021
+CLEC10A,CLEC10A,Hao 2021
+BDCA-2,CLEC4C,Hao 2021
+Neuropilin-1,NRP1,Hao 2021
+LAIR1,LAIR1,Hao 2021
+CD307c/FcRL3,FCRL3,Hao 2021
+FcRL4,FCRL4,Hao 2021
+FcRL5,FCRL5,Hao 2021
+VEGFR2,KDR,Hao 2021
+NKG2D,KLRK1,Hao 2021
+CRACC,SLAMF7,Hao 2021
+E-Cadherin,CDH1,Hao 2021
+N-Cadherin,CDH2,Hao 2021
+NKp46,NCR1,Hao 2021
+NKp30,NCR3,Hao 2021
+ABCG2,ABCG2,Hao 2021
+erbB2/HER-2,ERBB2,Hao 2021
+GITR,TNFRSF18,Hao 2021
+Tim-3,HAVCR2,Hao 2021
+CLEC9A/DNGR1,CLEC9A,Hao 2021
+CD45RA,PTPRC,Hao 2021
+CD45RB,PTPRC,Hao 2021
+CD45RO,PTPRC,Hao 2021
+NCAM,NCAM1,Hao 2021
+CD57,B3GAT1,Hao 2021
+P-Selectin,SELP,Hao 2021
+CD66a/c/e,CEACAM1,Hao 2021
+Ecto-5'-nucleotidase,NT5E,Hao 2021
+TAPA-1,CD81,Hao 2021
+ILT7,LILRA4,Hao 2021
+Thy1,THY1,Hao 2021
+Fas,FAS,Hao 2021
+TACTILE,CD96,Hao 2021
+CLEC12A,CLEC12A,Hao 2021
+CLEC1B,CLEC1B,Hao 2021
+CLEC2,CLEC1B,Hao 2021
+CX3CR1,CX3CR1,Hao 2021
+Galectin-9,LGALS9C,Hao 2021
+GP130,IL6ST,Hao 2021
+HLA-DR,HLA-DRA,Hao 2021
+IgD,IGHD,Hao 2021
+IgM,IGHM,Hao 2021
+LOX-1,OLR1,Hao 2021
+MERTK,MERTK,Hao 2021
+Notch 1,NOTCH1,Hao 2021
+Notch 3,NOTCH3,Hao 2021
+Podoplanin,PDPN,Hao 2021
+Siglec-8,SIGLEC8,Hao 2021
+TIGIT,TIGIT,Hao 2021
+VSTM3,TIGIT,Hao 2021
+Tim-4,TIMD4,Hao 2021
+TSLPR,CRLF2,Hao 2021
+VEGFR-3,FLT4,Hao 2021
+XCR1,XCR1,Hao 2021
+CDw113,NECTIN3,HGNC CD group
+CDw125,IL5RA,HGNC CD group
+CDw127,IL7R,HGNC CD group
+CDw136,MST1R,HGNC CD group
+CD40L,CD40LG,HGNC CD group
+CD158C,KIR3DP1,HGNC CD group
+CD158e2,KIR3DL1,HGNC CD group
+CD33L2,SIGLEC5,HGNC CD group
+CD174,FUT3,HGNC CD group
+CD95L,FASLG,HGNC CD group
+CDw128a,CXCR1,HGNC CD group
+CDw197,CCR7,HGNC CD group
+CDW210A,IL10RA,HGNC CD group
+CD210a,IL10RA,HGNC CD group
+CDw217,IL17RA,HGNC CD group
+CD23A,FCER2,HGNC CD group
+CD236R,GYPC,HGNC CD group
+CD24A,CD24,HGNC CD group
+CD3Z,CD247,HGNC CD group
+CD3H,CD247,HGNC CD group
+CD3Q,CD247,HGNC CD group
+CD164L1,CD248,HGNC CD group
+CD209L,CLEC4M,HGNC CD group
+CD209L1,CLEC4M,HGNC CD group
+CD81P3,IGSF8,HGNC CD group
+CD33L,SIGLEC6,HGNC CD group
+CD33L1,SIGLEC6,HGNC CD group
+CD32A,FCGR2A,HGNC CD group
+CDw32,FCGR2A,HGNC CD group
+CD32B,FCGR2B,HGNC CD group
+CD32C,FCGR2C,HGNC CD group
+CD41B,ITGA2B,HGNC CD group
+CD44R,CD44,HGNC CD group
+CDw44,CD44,HGNC CD group
+CD45R,PTPRC,HGNC CD group
+CDW50,ICAM3,HGNC CD group
+CDW52,CD52,HGNC CD group
+CD62,SELP,HGNC CD group
+CD64A,FCGR1A,HGNC CD group
+CD27L,CD70,HGNC CD group
+CD72b,CD72,HGNC CD group
+CD85b,LILRA6,HGNC CD group
+CD85l,LILRP1,HGNC CD group
+CD85m,LILRP2,HGNC CD group
+CD8B1,CD8B,HGNC CD group
+CDW92,SLC44A1,HGNC CD group
+CDw93,CD93,HGNC CD group

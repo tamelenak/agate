@@ -1,0 +1,36 @@
+# AGATE v1.0.0 benchmark bridge table: Mouse spleen (mouse_spleen)
+# Provenance: pre-registered (ours)
+# Panel antibodies: 30 total, 24 linked, 6 unlinked
+# Unlinked antibodies: TCR, Ly6G, Ter119, IgD, IgM, ERTR7
+# Format: antibody,gene (one row per gene; compatible with agate.annotate(..., bridge=...))
+antibody,gene
+CD45,Ptprc
+Ly6C,Ly6c1
+Ly6C,Ly6c2
+CD19,Cd19
+CD169,Siglec1
+CD106,Vcam1
+CD3,Cd3e
+CD3,Cd3d
+CD3,Cd3g
+CD1632,Fcgr3
+CD1632,Fcgr2b
+CD8a,Cd8a
+CD90,Thy1
+F480,Emr1
+CD11c,Itgax
+CD11b,Itgam
+CD27,Cd27
+CD5,Cd5
+CD79b,Cd79b
+CD71,Tfrc
+CD31,Pecam1
+CD4,Cd4
+B220,Ptprc
+CD35,Cr2
+CD2135,Cr2
+CD44,Cd44
+NKp46,Ncr1
+MHCII,H2-Aa
+MHCII,H2-Ab1
+MHCII,H2-Eb1

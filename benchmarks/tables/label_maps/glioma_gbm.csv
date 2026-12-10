@@ -1,0 +1,33 @@
+# AGATE v1.0.0 benchmark class label map: Glioblastoma (glioma_gbm)
+# Provenance: pre-registered (ours)
+# Classes: 8 in reference vocabulary (7 present in query)
+side,original_label,mapped_class,status,notes
+query,cAC1,malignant,mapped,
+query,cAC2,malignant,mapped,
+query,cOPC,malignant,mapped,
+query,cUndiff,malignant,mapped,
+query,cNPC,malignant,mapped,
+query,cMES,malignant,mapped,
+query,cMESHyp,malignant,mapped,
+query,Astro,astrocyte,mapped,
+query,Oligo,oligodendrocyte,mapped,
+query,Neuron,neuron,mapped,
+query,Mac,myeloid,mapped,
+query,Vasc,vascular,mapped,
+query,TcellCD4,lymphocyte,mapped,
+query,TcellCD8,lymphocyte,mapped,
+query,Bcell,lymphocyte,mapped,
+query,Neutro,,dropped,excluded (no counterpart or mixed/artifact)
+query,low,,dropped,excluded (no counterpart or mixed/artifact)
+query,excluded,,dropped,excluded (no counterpart or mixed/artifact)
+reference,Malignant,malignant,mapped,
+reference,Astrocyte,astrocyte,mapped,
+reference,Oligodendrocyte,oligodendrocyte,mapped,
+reference,Excitatory neuron,neuron,mapped,
+reference,Inhibitory neuron,neuron,mapped,
+reference,TAM,myeloid,mapped,
+reference,Endothel,vascular,mapped,
+reference,Pericyte,vascular,mapped,
+reference,Lymphocyte,lymphocyte,mapped,
+reference,OPC,OPC,atlas_only,
+reference,Other,,dropped,excluded (no counterpart or mixed/artifact)

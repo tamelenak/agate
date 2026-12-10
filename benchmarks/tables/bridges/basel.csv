@@ -1,0 +1,43 @@
+# AGATE v1.0.0 benchmark bridge table: Breast (Basel IMC) (basel)
+# Provenance: pre-registered (ours)
+# Panel antibodies: 31 total, 31 linked, 0 unlinked
+# Format: antibody,gene (one row per gene; compatible with agate.annotate(..., bridge=...))
+antibody,gene
+EGFR,EGFR
+Ecadherin,CDH1
+Estrogen Receptor,ESR1
+GATA3,GATA3
+Ki-67,MKI67
+SMA,ACTA2
+Vimentin,VIM
+Cleaved Caspase3,CASP3
+c-erbB-2 - Her2,ERBB2
+p53,TP53
+Keratin Epithelial,KRT8
+Keratin Epithelial,KRT18
+Keratin Epithelial,KRT19
+Keratin Epithelial,KRT5
+Cytokeratin 19,KRT19
+Progesterone Receptor A/B,PGR
+c-Myc,MYC
+Fibronectin,FN1
+Keratin 14 (KRT14),KRT14
+Slug,SNAI2
+CD20,MS4A1
+CD31,PECAM1
+CD31,VWF
+Cytokeratin 5,KRT5
+CD44,CD44
+CD45,PTPRC
+CD68,CD68
+CD3,CD3D
+CD3,CD3E
+CD3,CD3G
+Carbonic Anhydrase IX,CA9
+Cytokeratin 8/18,KRT8
+Cytokeratin 8/18,KRT18
+Cytokeratin 7,KRT7
+Twist,TWIST1
+p- Histone,H3F3A
+p- S6,RPS6
+p- mTOR,MTOR
