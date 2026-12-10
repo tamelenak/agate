@@ -1,0 +1,52 @@
+# AGATE v1.0.0 benchmark class label map: Colorectal cancer (Schurch CODEX) (crc)
+# Provenance: pre-registered (ours)
+# Classes: 14 in reference vocabulary (13 present in query)
+side,original_label,mapped_class,status,notes
+query,tumor cells,epithelial,mapped,
+query,CD68+CD163+ macrophages,macrophage/monocyte,mapped,
+query,CD68+ macrophages,macrophage/monocyte,mapped,
+query,CD68+ macrophages GzmB+,macrophage/monocyte,mapped,
+query,CD11b+CD68+ macrophages,macrophage/monocyte,mapped,
+query,CD163+ macrophages,macrophage/monocyte,mapped,
+query,CD11b+ monocytes,macrophage/monocyte,mapped,
+query,smooth muscle,smooth muscle,mapped,
+query,granulocytes,granulocyte,mapped,
+query,stroma,stroma,mapped,
+query,CD8+ T cells,CD8 T cell,mapped,
+query,CD4+ T cells CD45RO+,CD4 T cell,mapped,
+query,CD4+ T cells,CD4 T cell,mapped,
+query,CD4+ T cells GATA3+,CD4 T cell,mapped,
+query,Tregs,CD4 T cell,mapped,
+query,B cells,B cell,mapped,
+query,plasma cells,plasma cell,mapped,
+query,vasculature,vasculature,mapped,
+query,NK cells,NK cell,mapped,
+query,CD11c+ DCs,DC,mapped,
+query,nerves,nerve,mapped,
+query,dirt,,dropped,excluded (no counterpart or mixed/artifact)
+query,undefined,,dropped,excluded (no counterpart or mixed/artifact)
+query,immune cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,immune cells / vasculature,,dropped,excluded (no counterpart or mixed/artifact)
+query,tumor cells / immune cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,adipocytes,,dropped,excluded (no counterpart or mixed/artifact)
+query,lymphatics,,dropped,excluded (no counterpart or mixed/artifact)
+query,CD3+ T cells,,dropped,excluded (no counterpart or mixed/artifact)
+reference,Epi,epithelial,mapped,
+reference,TCD4,CD4 T cell,mapped,
+reference,TCD8,CD8 T cell,mapped,
+reference,B,B cell,mapped,
+reference,Plasma,plasma cell,mapped,
+reference,Macro,macrophage/monocyte,mapped,
+reference,Mono,macrophage/monocyte,mapped,
+reference,DC,DC,mapped,
+reference,Granulo,granulocyte,mapped,
+reference,NK,NK cell,mapped,
+reference,Fibro,stroma,mapped,
+reference,Peri,smooth muscle,mapped,
+reference,SmoothMuscle,smooth muscle,mapped,
+reference,Endo,vasculature,mapped,
+reference,Schwann,nerve,mapped,
+reference,Mast,mast cell,atlas_only,
+reference,Tgd,,dropped,excluded (no counterpart or mixed/artifact)
+reference,TZBTB16,,dropped,excluded (no counterpart or mixed/artifact)
+reference,ILC,,dropped,excluded (no counterpart or mixed/artifact)

@@ -1,0 +1,16 @@
+# AGATE v1.0.0 benchmark class label map: Tonsil (MaxFuse benchmark) (tonsil)
+# Provenance: published (MaxFuse)
+# Classes: 6 in reference vocabulary (6 present in query)
+side,original_label,mapped_class,status,notes
+query,B-CD22-CD40,B-CD22-CD40,mapped,MaxFuse published tonsil vocabulary
+query,B-Ki67,B-Ki67,mapped,MaxFuse published tonsil vocabulary
+query,CD4 T,CD4 T,mapped,MaxFuse published tonsil vocabulary
+query,CD8 T,CD8 T,mapped,MaxFuse published tonsil vocabulary
+query,DC,DC,mapped,MaxFuse published tonsil vocabulary
+query,Plasma,Plasma,mapped,MaxFuse published tonsil vocabulary
+reference,B-CD22-CD40,B-CD22-CD40,mapped,MaxFuse published tonsil vocabulary
+reference,B-Ki67,B-Ki67,mapped,MaxFuse published tonsil vocabulary
+reference,CD4 T,CD4 T,mapped,MaxFuse published tonsil vocabulary
+reference,CD8 T,CD8 T,mapped,MaxFuse published tonsil vocabulary
+reference,DC,DC,mapped,MaxFuse published tonsil vocabulary
+reference,Plasma,Plasma,mapped,MaxFuse published tonsil vocabulary

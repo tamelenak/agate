@@ -1,0 +1,80 @@
+# AGATE supplement to bridge.csv: antibodies that imaging panels name by their protein rather than a CD
+# designation or the Hao et al. (2021) CITE-seq antibody sheet. Hand-curated using HGNC approved gene
+# symbols, used only for antibody names not present in bridge.csv. Pan-keratin antibodies map to the
+# keratins of squamous and simple epithelia (KRT5, KRT8, KRT18, KRT19). One row per (antibody, gene).
+antibody,gene,source
+Ki-67,MKI67,hand-curated
+Vimentin,VIM,hand-curated
+Collagen IV,COL4A1,hand-curated
+Collagen IV,COL4A2,hand-curated
+Collagen I,COL1A1,hand-curated
+Collagen I,COL1A2,hand-curated
+Cytokeratin,KRT5,hand-curated
+Cytokeratin,KRT8,hand-curated
+Cytokeratin,KRT18,hand-curated
+Cytokeratin,KRT19,hand-curated
+Pan-cytokeratin,KRT5,hand-curated
+Pan-cytokeratin,KRT8,hand-curated
+Pan-cytokeratin,KRT18,hand-curated
+Pan-cytokeratin,KRT19,hand-curated
+panCK,KRT5,hand-curated
+panCK,KRT8,hand-curated
+panCK,KRT18,hand-curated
+panCK,KRT19,hand-curated
+Cytokeratin 5,KRT5,hand-curated
+CK5,KRT5,hand-curated
+Cytokeratin 7,KRT7,hand-curated
+CK7,KRT7,hand-curated
+Cytokeratin 8/18,KRT8,hand-curated
+Cytokeratin 8/18,KRT18,hand-curated
+CK8-18,KRT8,hand-curated
+CK8-18,KRT18,hand-curated
+Cytokeratin 19,KRT19,hand-curated
+CK19,KRT19,hand-curated
+Keratin 14,KRT14,hand-curated
+CK14,KRT14,hand-curated
+aSMA,ACTA2,hand-curated
+SMA,ACTA2,hand-curated
+alpha-SMA,ACTA2,hand-curated
+NeuN,RBFOX3,hand-curated
+Iba1,AIF1,hand-curated
+NG2,CSPG4,hand-curated
+GLUT1,SLC2A1,hand-curated
+MT1-MMP,MMP14,hand-curated
+p53,TP53,hand-curated
+P2Y12,P2RY12,hand-curated
+HLA-ABC,HLA-A,hand-curated
+HLA-ABC,HLA-B,hand-curated
+HLA-ABC,HLA-C,hand-curated
+beta-catenin,CTNNB1,hand-curated
+Granzyme B,GZMB,hand-curated
+Synaptophysin,SYP,hand-curated
+Chromogranin A,CHGA,hand-curated
+Fibronectin,FN1,hand-curated
+Nestin,NES,hand-curated
+Caveolin-1,CAV1,hand-curated
+FSP1,S100A4,hand-curated
+FAPalpha,FAP,hand-curated
+c-Myc,MYC,hand-curated
+T-bet,TBX21,hand-curated
+Slug,SNAI2,hand-curated
+Twist,TWIST1,hand-curated
+Estrogen Receptor,ESR1,hand-curated
+ER,ESR1,hand-curated
+Progesterone Receptor,PGR,hand-curated
+PR,PGR,hand-curated
+HER2,ERBB2,hand-curated
+Cleaved Caspase 3,CASP3,hand-curated
+Na-K-ATPase,ATP1A1,hand-curated
+Carbonic Anhydrase IX,CA9,hand-curated
+CAIX,CA9,hand-curated
+IgA,IGHA1,hand-curated
+IgA,IGHA2,hand-curated
+IgG,IGHG1,hand-curated
+IgG,IGHG2,hand-curated
+IgG,IGHG3,hand-curated
+IgG,IGHG4,hand-curated
+TGF-beta,TGFB1,hand-curated
+Neurofilament,NEFL,hand-curated
+Neurofilament,NEFM,hand-curated
+Neurofilament,NEFH,hand-curated

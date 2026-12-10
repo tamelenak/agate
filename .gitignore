@@ -1,0 +1,30 @@
+# Temp files
+.DS_Store
+*~
+buck-out/
+
+# IDEs
+/.idea/
+/.vscode/
+
+# Compiled / Python caches
+.venv/
+uv.lock
+__pycache__/
+*.py[cod]
+.*cache/
+
+# Distribution / packaging
+/build/
+/dist/
+*.egg-info/
+.eggs/
+
+# Tests and coverage
+/data/
+/node_modules/
+/.coverage*
+
+# Docs build outputs
+/docs/generated/
+/docs/_build/

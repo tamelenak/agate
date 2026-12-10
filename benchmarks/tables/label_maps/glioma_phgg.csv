@@ -1,0 +1,27 @@
+# AGATE v1.0.0 benchmark class label map: Paediatric glioma (glioma_phgg)
+# Provenance: pre-registered (ours)
+# Classes: 7 in reference vocabulary (6 present in query)
+side,original_label,mapped_class,status,notes
+query,Intermediate Tumor Cells,Other Neural + Glial,mapped,
+query,Proneural Tumor Cells,Other Neural + Glial,mapped,
+query,Mesenchymal-1 Tumor Cells,Other Neural + Glial,mapped,
+query,Mesenchymal-2 Tumor Cells,Other Neural + Glial,mapped,
+query,Macrophages,Macrophages/Microglia,mapped,
+query,HLA-hi Macrophages,Macrophages/Microglia,mapped,
+query,CD163+CD206+ Macrophages,Macrophages/Microglia,mapped,
+query,Microglia,Macrophages/Microglia,mapped,
+query,CD4+ T Cell,T Cells,mapped,
+query,CD8+ T Cell,T Cells,mapped,
+query,Oligodendrocytes/White Matter,Mature Oligodendrocytes,mapped,
+query,Mature Neurons,Mature Neurons,mapped,
+query,Endothelial Cells,Endothelial Cells,mapped,
+query,Neutrophils,,dropped,excluded (no counterpart or mixed/artifact)
+query,Macrophages/Tumor Cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,Tumor/Vascular,,dropped,excluded (no counterpart or mixed/artifact)
+reference,Endothelial Cells,Endothelial Cells,mapped,
+reference,Macrophages/Microglia,Macrophages/Microglia,mapped,
+reference,Mature Neurons,Mature Neurons,mapped,
+reference,Mature Oligodendrocytes,Mature Oligodendrocytes,mapped,
+reference,Other Neural + Glial,Other Neural + Glial,mapped,
+reference,Pericytes,Pericytes,atlas_only,
+reference,T Cells,T Cells,mapped,

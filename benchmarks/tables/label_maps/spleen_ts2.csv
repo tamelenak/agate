@@ -1,0 +1,76 @@
+# AGATE v1.0.0 benchmark class label map: Spleen (spleen_ts2)
+# Provenance: pre-registered (ours)
+# Classes: 10 in reference vocabulary (10 present in query)
+side,original_label,mapped_class,status,notes
+query,T-Helper cells (CD4),CD4 T,mapped,
+query,Activated T-Helper cells (CD278/CD4),CD4 T,mapped,
+query,T Follicular Helper cells,CD4 T,mapped,
+query,T-Killer cells (CD8),CD8 T,mapped,
+query,B cells (CD19),B cell,mapped,
+query,B cells (CD19/IgM),B cell,mapped,
+query,B cells - (CD19/CD22/CD40),B cell,mapped,
+query,Proliferating B cells (CD19/Ki67),B cell,mapped,
+query,Plasma cells (CD38),plasma cell,mapped,
+query,Plasma cells (CD38/CD31),plasma cell,mapped,
+query,NK cells,NK cell,mapped,
+query,Macrophages,monocyte/macrophage,mapped,
+query,Macrophages near ECM,monocyte/macrophage,mapped,
+query,Granulocytes,granulocyte,mapped,
+query,Granulocytes near ECM,granulocyte,mapped,
+query,DCs (CD123),plasmacytoid DC,mapped,
+query,DCs (CD123 near tetraspanins),plasmacytoid DC,mapped,
+query,Blood vessels,endothelial,mapped,
+query,Blood vessels near ECM,endothelial,mapped,
+query,Lymphatic vasculature,endothelial,mapped,
+query,Stromal cells,stromal,mapped,
+query,Stromal cells near CD45+ cells,stromal,mapped,
+query,CD4/CD8 -/- T cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,ECM near CD3+ cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,ECM near CD45+ cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,Epithelial cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,Epithelial cells near CD45+ cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,FDCs,,dropped,excluded (no counterpart or mixed/artifact)
+query,Proliferating CD45+ cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,Tetraspanin positive cells,,dropped,excluded (no counterpart or mixed/artifact)
+query,Vimentin positive cells (CD45-),,dropped,excluded (no counterpart or mixed/artifact)
+reference,b cell,B cell,mapped,
+reference,memory b cell,B cell,mapped,
+reference,naive b cell,B cell,mapped,
+reference,cd4-positive alpha-beta t cell,CD4 T,mapped,
+reference,"cd4-positive, alpha-beta t cell",CD4 T,mapped,
+reference,"cd4-positive, alpha-beta memory t cell",CD4 T,mapped,
+reference,"naive thymus-derived cd4-positive, alpha-beta t cell",CD4 T,mapped,
+reference,regulatory t cell,CD4 T,mapped,
+reference,cd8-positive alpha-beta t cell,CD8 T,mapped,
+reference,"cd8-positive, alpha-beta t cell",CD8 T,mapped,
+reference,"cd8-positive, alpha-beta memory t cell",CD8 T,mapped,
+reference,"naive thymus-derived cd8-positive, alpha-beta t cell",CD8 T,mapped,
+reference,plasma cell,plasma cell,mapped,
+reference,nk cell,NK cell,mapped,
+reference,natural killer cell,NK cell,mapped,
+reference,macrophage,monocyte/macrophage,mapped,
+reference,monocyte,monocyte/macrophage,mapped,
+reference,classical monocyte,monocyte/macrophage,mapped,
+reference,intermediate monocyte,monocyte/macrophage,mapped,
+reference,non-classical monocyte,monocyte/macrophage,mapped,
+reference,neutrophil,granulocyte,mapped,
+reference,plasmacytoid dendritic cell,plasmacytoid DC,mapped,
+reference,endothelial cell,endothelial,mapped,
+reference,stromal cell,stromal,mapped,
+reference,fibroblast,stromal,mapped,
+reference,t cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,type i nk t cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,mature nk t cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,innate lymphoid cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,cd141-positive myeloid dendritic cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,cd1c-positive myeloid dendritic cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,mature conventional dendritic cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,myeloid dendritic cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,mast cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,erythrocyte,,dropped,excluded (no counterpart or mixed/artifact)
+reference,platelet,,dropped,excluded (no counterpart or mixed/artifact)
+reference,hematopoietic stem cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,hematopoietic precursor cell,,dropped,excluded (no counterpart or mixed/artifact)
+reference,basophil,,dropped,excluded (no counterpart or mixed/artifact)
+reference,"cd4-positive, alpha-beta thymocyte",,dropped,excluded (no counterpart or mixed/artifact)
+reference,"cd8-positive, alpha-beta thymocyte",,dropped,excluded (no counterpart or mixed/artifact)

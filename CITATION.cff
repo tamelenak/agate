@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use AGATE, please cite the software and associated paper below."
+title: "Zero-Annotation Cell Typing for Spatial Proteomics in the Weak-Linkage Regime"
+type: software
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+url: "https://github.com/tamelenak/agate"
+repository-code: "https://github.com/tamelenak/agate"
+authors:
+  - family-names: Künzle
+    given-names: Tamara
+    email: tamara.kuenzle@bluewin.ch
+  - family-names: Ovsjanikov
+    given-names: Maks
+  - family-names: Alentorn
+    given-names: Agusti
+keywords:
+  - spatial proteomics
+  - cell-type annotation
+  - single-cell RNA-seq
+  - cross-modal label transfer
+  - weak linkage
+preferred-citation:
+  type: article
+  title: "Zero-Annotation Cell Typing for Spatial Proteomics in the Weak-Linkage Regime"
+  authors:
+    - family-names: Künzle
+      given-names: Tamara
+    - family-names: Ovsjanikov
+      given-names: Maks
+    - family-names: Alentorn
+      given-names: Agusti
+  year: 2026
+  notes: "NeurIPS 2026 Workshop on ML for Spatially Resolved High-Dimensional Biology (ML4SpatialBio); bioRxiv v1 preprint DOI to be added upon posting."
